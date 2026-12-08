@@ -37,7 +37,7 @@ RUN SOFKA_URL="https://github.com/nklmilojevic/sofka/releases/download/${SOFKA_V
     rm -f "${SOFKA_URL##*/}"
 
 # renovate: datasource=github-tags depName=aws/aws-cli
-ARG AWS_CLI_VERSION=2.43.1
+ARG AWS_CLI_VERSION=2.43.2
 RUN ARCH=$([ "${TARGETARCH}" = "amd64" ] && echo "x86_64" || echo "aarch64") && \
     curl -O -L "https://awscli.amazonaws.com/awscli-exe-linux-${ARCH}-${AWS_CLI_VERSION}.zip" && \
     unzip "awscli-exe-linux-${ARCH}-${AWS_CLI_VERSION}.zip" && \
