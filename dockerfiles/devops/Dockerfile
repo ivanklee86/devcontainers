@@ -30,7 +30,7 @@ RUN K9S_URL="https://github.com/derailed/k9s/releases/download/${K9S_VERSION}/k9
 
 # - Install sofka (Kubernetes TUI)
 # renovate: datasource=github-releases depName=nklmilojevic/sofka
-ARG SOFKA_VERSION=v0.42.0
+ARG SOFKA_VERSION=v0.42.1
 RUN SOFKA_URL="https://github.com/nklmilojevic/sofka/releases/download/${SOFKA_VERSION}/sofka_${SOFKA_VERSION#v}_${TARGETARCH}.deb" && \
     curl -O -L "$SOFKA_URL" && \
     dpkg -i "${SOFKA_URL##*/}" && \
