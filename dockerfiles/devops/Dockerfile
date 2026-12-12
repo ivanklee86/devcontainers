@@ -22,7 +22,7 @@ RUN JSONNET_URL="https://github.com/google/go-jsonnet/releases/download/${JSONNE
 
 # - Install k9s (quay.io/derailed/k9s image stopped publishing at v0.50.4)
 # renovate: datasource=github-releases depName=derailed/k9s
-ARG K9S_VERSION=v0.51.0
+ARG K9S_VERSION=v0.60.0
 RUN K9S_URL="https://github.com/derailed/k9s/releases/download/${K9S_VERSION}/k9s_linux_${TARGETARCH}.deb" && \
     curl -O -L "$K9S_URL" && \
     dpkg -i "${K9S_URL##*/}" && \
