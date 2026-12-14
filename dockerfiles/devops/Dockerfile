@@ -52,6 +52,6 @@ COPY --from=ghcr.io/terraform-linters/tflint:v0.66.0 /usr/local/bin/tflint /usr/
 
 # - Install Kubernetes tools
 COPY --from=registry.k8s.io/kubectl:v1.37.4 /bin/kubectl /usr/local/bin/kubectl
-COPY --from=alpine/helm:4.3.2 /usr/bin/helm /usr/local/bin/helm
+COPY --from=alpine/helm:4.3.3 /usr/bin/helm /usr/local/bin/helm
 COPY --from=grafana/tanka:0.40.2 /usr/local/bin/tk /usr/local/bin/tk
 COPY --from=grafana/tanka:0.40.2 /usr/local/bin/jb /usr/local/bin/jb
