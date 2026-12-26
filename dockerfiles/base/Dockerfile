@@ -51,7 +51,7 @@ RUN curl -fsSL https://bun.sh/install | bash -s "bun-v${BUN_VERSION}"
 
 # Install ccusage
 # renovate: datasource=npm depName=ccusage
-ARG CCUSAGE_VERSION=20.1.3
+ARG CCUSAGE_VERSION=20.1.4
 RUN bun install -g ccusage@${CCUSAGE_VERSION}
 
 # Install uv and Python (Claude Code reaches for Python a lot)

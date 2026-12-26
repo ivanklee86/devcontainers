@@ -23,7 +23,7 @@ RUN rustup component add rustfmt clippy rust-analyzer rust-src && \
 # Install cargo-binstall (prebuilt binaries instead of compiling from source)
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=cargo-bins/cargo-binstall
-ARG CARGO_BINSTALL_VERSION=v1.30.0
+ARG CARGO_BINSTALL_VERSION=v1.31.0
 RUN ARCH=$([ "${TARGETARCH}" = "amd64" ] && echo "x86_64" || echo "aarch64") && \
     curl -fsSL "https://github.com/cargo-bins/cargo-binstall/releases/download/${CARGO_BINSTALL_VERSION}/cargo-binstall-${ARCH}-unknown-linux-musl.tgz" \
     | tar -xz -C /usr/local/cargo/bin cargo-binstall
