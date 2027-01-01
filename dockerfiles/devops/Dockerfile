@@ -7,7 +7,7 @@ ENV TENV_AUTO_INSTALL=true
 ARG TARGETARCH
 USER root
 # renovate: datasource=github-releases depName=tofuutils/tenv
-ARG TENV_VERSION=v4.16.9
+ARG TENV_VERSION=v4.17.0
 RUN TENV_URL="https://github.com/tofuutils/tenv/releases/download/${TENV_VERSION}/tenv_${TENV_VERSION}_${TARGETARCH}.deb" && \
     curl -O -L "$TENV_URL" && \
     dpkg -i "${TENV_URL##*/}" && \
