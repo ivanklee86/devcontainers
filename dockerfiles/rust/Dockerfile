@@ -1,4 +1,4 @@
-FROM rust:1.100.1-slim-trixie AS rust
+FROM rust:1.101.0-slim-trixie AS rust
 
 FROM base
 
